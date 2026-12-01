@@ -7,7 +7,7 @@ let findLCMM2 = (a,b) => {
         n++;
     }
 };
-
+//Inputs
 let a = 11;
 let b = 13;
 console.log(`GCD of (${a},${b}) is ${findLCMM2(a,b)}`);
