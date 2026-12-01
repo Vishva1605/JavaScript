@@ -6,4 +6,4 @@ while(number!==0){
 }
 console.log(count);
 //OR
-// console.log(Math.floor(Math.log10(number))+1);
+// console.log(Mat h.floor(Math.log10(number))+1);
