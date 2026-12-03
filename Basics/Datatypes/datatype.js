@@ -24,6 +24,27 @@ console.log(eid);
 
 console.log("Datatype in Javascript.");
 
+//----------------------------------------------------------------------
+
+// Variable Hoisting : If we try to access any variable before its declaration, if the variable is declared by using var keyword, the declaration part will be moving to the top.
+// var a;
+// console.log(a);
+// let b;
+// console.log(b);
+// var c = 20;
+// console.log(c);
+// let d = 20;
+// console.log(d);
+// console.log(z); // error: it is not defined.
+console.log(a);
+var a; // var a ; console.log(a) = undefined;
+// console.log(b); // error : b is not accessed before initializing.
+// let b;
+console.log(e); // var e ; console.log(e) = undefined;
+var e = 20;
+console.log(e);
+// console.log(b);  // error : b is not accessed before initializing.
+// let b = 10;
 
 //1.primitive datatype : 
 
