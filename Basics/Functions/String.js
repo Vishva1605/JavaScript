@@ -15,3 +15,4 @@ console.log(s2.toLowerCase());
 // 3. charAt();
 console.log(s3);
 console.log(s3.charAt(4));
+

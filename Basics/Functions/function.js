@@ -75,7 +75,7 @@ let parent = () => {
 parent();
 
 // ###### Higher Order Function & CallBack Function;
-// higher order function : A function which is having Function as an argument or parameter is called as higher order function.
+//  higher order function : A function which is having Function as an argument or parameter is called as higher order function.
 // Callback function : The function which is passed as a argument is called Callback function .
 let hai = (a /*higher order function*/) => {
     a();

@@ -1,3 +1,4 @@
+
 let calculator = (fun) =>{
     console.log(fun());
 }

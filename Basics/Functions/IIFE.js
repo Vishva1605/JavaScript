@@ -1,4 +1,4 @@
-// IIFE -> Immediate Invoke Function Expression
+//IIFE -> Immediate Invoke Function Expression
 console.log("I am IIFE Function");
 (
     function () {

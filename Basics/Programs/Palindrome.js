@@ -1,4 +1,4 @@
-let s = "Dad";
+let s = "racecar";
 let i = 0;
 let j = s.length-1;
 function isPalindrome(s){
