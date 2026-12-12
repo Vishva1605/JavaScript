@@ -54,3 +54,37 @@ let frontend = ['html','css','js','react'];
 let backend = ['node','express','mongoDb'];
 let fullstack = frontend.concat(backend,backend);
 console.log(fullstack);
+// 9. slice : used to extract a part of array
+console.log('\t\tslice');
+let z = [8,10,20,30,40,50];
+console.log(z.slice(2,5));
+console.log(z);
+// 10. splice : used to remove a delete the array element and modifies the original array and also add element
+console.log('\t\tsplice');
+console.log(z.splice(1,3));
+console.log(z);
+let y = [10,20,30,40,50,60,70];
+console.log(y.splice(1,0,100));
+console.log(y);
+let x = [10,20,30,40,50,60,70];
+console.log(x.splice(2,0,25));
+console.log(x);
+// 11. reverse : used to reverse the array;
+console.log('\t\treverse');
+let laptop = ["Hp","Acer","Dell","Samsung"];
+console.log(laptop);
+console.log(laptop.reverse());
+// 12. join : used to convert array to string
+console.log('\t\tjoin');
+let a = ['r','a','m','e','s','h'];
+console.log(a);
+console.log(a.join());
+console.log(a.join(""));
+console.log(a.join("$"));
+console.log(a);
+// 13. flat : used to
+console.log('\t\tflat')
+let nestedarr = [1,2,3,[4,5,6,[7,8,9,[10,11,12]]]];
+console.log(nestedarr);
+console.log(nestedarr.flat(Infinity));
+console.log(nestedarr.flat(0));
