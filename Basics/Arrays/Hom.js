@@ -50,3 +50,37 @@ let arr2 = [9,1,8,2,7,3];
 arr2.forEach((ele,index,arr2)=>{
     console.log(index,ele,arr2);
 });
+// 5. Sort : Used to sort the array in ASC or DSC
+console.log('\t\tSort');
+//ASC
+console.log('\tASCENDING');
+let sort = [7,2,1,9,6,3];
+sort.sort((a,b)=>a-b);
+console.log(sort);
+//DESC
+let sort1 = [100,400,3,200,2,1,50];
+console.log('\tDESCENDING');
+sort1.sort((a,b)=>b-a);
+// sort1.sort(); // [Default Lexogaphical sort]
+console.log(sort1);
+// 6. String
+let fruits = ['mango','grapes','jackfruit','apple','orange','banana'];
+// fruits.sort((a,b)=>a-b); // doesnt work
+fruits.sort((a,b)=>a.localeCompare(b));
+console.log(fruits);
+// 7. Reduce : used to add or multiply full array. it accepts 4 parameters.(accumulator,element,index,array)
+let reduce = [16,17,19,20,32,45,27];
+console.log('\t\tReduce');
+let totalAge = reduce.reduce((acc,ele)=>{return acc+ele;},0);
+let multiplyAge = reduce.reduce((acc,ele)=>{return acc*ele},1);
+console.log(totalAge);
+console.log(multiplyAge);
+console.log("---------------------------------------------------");
+      //second
+let Ages = [10,2,3,4,5];
+let zzz = Ages.reduce((acc,ele)=>acc+ele);
+let yyy = Ages.reduce((acc,ele)=>acc*ele);
+console.log(zzz);
+console.log(yyy);
+let sum = Ages.reduce((acc,ele)=>{console.log("Accumulator value is",acc);return acc*ele});
+console.log(sum);
