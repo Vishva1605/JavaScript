@@ -100,8 +100,8 @@ let mobile = {
 console.log(mobile);
 console.log("\t\tAfter Seal");
 Object.seal(mobile);
-mobile.color = 'gray'; // only modificationn is allowed in seal
-delete mobile.price; // cannot be able to delete or modify
+mobile.color = 'gray'; // only modification is allowed in seal
+delete mobile.price; // cannot be able to delete or add
 mobile.ram = 8;
 console.log(mobile);
 // 7. Object isSealed
@@ -109,3 +109,30 @@ console.log('\t\tObject isSealed');
 console.log(Object.isSealed(mobile));
 console.log(Object.isSealed(laptop));
 console.log(Object.isSealed(emp));
+// 8. Object assign
+console.log('\t\tObject Assign');
+let user = {
+    uname:'smith',
+    uid:101,
+}
+let address = {
+    city:'Bangalore',
+    pin:608601,
+}
+let jobDetails = {
+    roll:'Developer',
+    company:'ABC',
+    location:'Madurai',
+}
+// let userDetail = Object.assign(user,address,jobDetails); // Object.assign(initiate,combineObject....,..,);
+let userDetail = Object.assign({},user,address,jobDetails);
+console.log(userDetail);
+console.log(user);
+console.log(address);
+console.log(jobDetails);
+// 9. Has Own Property; it accepts only one parameter
+console.log('\t\thasOwnProperty');
+console.log(user.hasOwnProperty("uname"));
+console.log(user.hasOwnProperty("phone"));
+console.log(user.hasOwnProperty("uname","uid")); //checks only 0th index
+console.log(user.hasOwnProperty("phone","uname")); //checks only 0th index
