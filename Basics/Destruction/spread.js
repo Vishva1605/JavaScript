@@ -39,6 +39,7 @@ let obj1 = {
     name:'laptop',price:65000
 }
 console.log(obj1);
+// adding element at end of the object
 let obj2 = {...obj1,color:'Black'};
 console.log(obj2);
 
@@ -49,3 +50,22 @@ let copy = a1; // sharing the same reference
 copy.push(60);
 console.log(a1);
 console.log(copy);
+let a = 10;
+let b = a;
+b = 20;
+console.log(a,b);
+
+// DEEP COPY
+console.log('\t\tDEEP COPY');
+let a2 = [10,20,30];
+let copy2 = [...a2];
+copy2.push(40);
+console.log(a2);
+console.log(copy2);
+
+console.log("'\t\tDEEP COPY BY JSON METHOD");
+let a3 = ['john','smith','blake'];
+let temp = JSON.parse(JSON.stringify(a3));
+temp.push('miller');
+console.log(a3);
+console.log(temp);
