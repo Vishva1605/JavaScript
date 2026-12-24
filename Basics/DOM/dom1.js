@@ -10,7 +10,8 @@ console.log(paragraph);
 // console.log(paragraph[0]);
 // for(let p of paragraph){
 //     console.log(p);
-// } working 
+// } working
+
 
 // paragraph.array.forEach(element => {console.log(element);}); not working
 let navigation = document.getElementsByTagName("nav");

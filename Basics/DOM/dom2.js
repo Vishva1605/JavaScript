@@ -1,3 +1,4 @@
+
 //3. Document.QuerySelector
 console.log('\t\tQuery Selector');
 
