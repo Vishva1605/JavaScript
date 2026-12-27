@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .main {
+            height: 100vh;
+            width: 100vw;
+            background: url("clock_frame.jpg");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding-top: 150px;
+        }
+        #header{
+            font-size: 40px;
+            box-shadow: 10px 10px 10px grey;
+            border-radius: 5px;
+            text-shadow: 2px 2px 2px orangered;
+        }
+        #time{
+            font-size: 30px;
+            box-shadow: 10px 10px 10px grey;
+            border-radius: 5px;
+            text-shadow: 2px 2px 2px orangered;
+        }
+        #date{
+            font-size: 35px;
+            box-shadow: 10px 10px 10px grey;
+            border-radius: 5px;
+            text-shadow: 2px 2px 2px orangered;
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>Digital Clock</h1>
+        <div>
+            <h2></h2>
+            <h3></h3>
+        </div>
+    </main>
+    <script>
+        //targeting elements
+        let main = document.querySelector("main");
+        console.log(main);
+        let header = document.querySelector("h1");
+        console.log(header);
+        let time = document.querySelector("h2");
+        console.log(time);
+        let date = document.querySelector("h3");
+        console.log(date);
+
+        //Setting Attributes for elements to perform style in css;
+        main.classList.add("main");
+        header.setAttribute("id","header");
+        time.setAttribute("id", "time");
+        date.setAttribute("id", "date");
+
+        // creating date and storing it in a variable
+        let d = () => new Date;
+        console.log("Creating Date : " + d());
+
+        // creating clock
+        const TIME = () => time.innerText = d().toLocaleTimeString();
+        const DATE = () => date.innerText = d().toLocaleDateString();
+        TIME();
+        DATE();
+        setInterval(TIME, 1000);
+        setInterval(DATE, 1000);
+    </script>
+</body>
+
+</html>
