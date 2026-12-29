@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Mouse Event</h1>
+    <button onclick="add()">Add</button>
+    <button onclick="wish()">Wish Me</button>
+    <button ondblclick="greet('Vishva')">Click Me Twice</button>
+    <script src="./mouseEven.js"></script>
+
+    <button onclick="bgCol('red')">RED</button>
+    <button onclick="bgCol('green')">GREEN</button>
+    <button onclick="bgCol('blue')">BLUE</button>
+    <button onclick="bgCol('pink')">PINK</button>
+    <button onclick="bgCol('white')">WHITE</button>
+
+    <section onmouseover="changeShape()" onmouseleave="changeShape2()"><h1>Change me to circle</h1></section>
+</body>
+
+</html>
