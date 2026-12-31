@@ -28,3 +28,16 @@ let changeShape2 = ()=>{
     section.style.borderRadius = "0px";
     section.style.backgroundColor = "white";
 }
+
+let article = document.querySelector("article");
+console.log(article);
+let h1 = document.getElementById("h");
+console.log(h1);
+let count = 0;
+let increaseCount = ()=>{
+    h1.innerText = count++;
+};
+let resetCount = () =>{
+    count = 0;
+    h1.innerText = count;
+}

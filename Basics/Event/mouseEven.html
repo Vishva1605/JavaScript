@@ -11,6 +11,14 @@
             width: 200px;
             border: 2px solid black;
         }
+        article{
+            height: 200px;
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid black;
+        }
     </style>
 </head>
 
@@ -19,7 +27,6 @@
     <button onclick="add()">Add</button>
     <button onclick="wish()">Wish Me</button>
     <button ondblclick="greet('Vishva')">Click Me Twice</button>
-    <script src="./mouseEven.js"></script>
 
     <button onclick="bgCol('red')">RED</button>
     <button onclick="bgCol('green')">GREEN</button>
@@ -28,6 +35,8 @@
     <button onclick="bgCol('white')">WHITE</button>
 
     <section onmouseover="changeShape()" onmouseleave="changeShape2()"><h1>Change me to circle</h1></section>
-</body>
+    <article onmousemove="increaseCount()" onmouseout="resetCount()"><h1 id="h">0</h1></article>
 
+    <script src="./mouseEven.js"></script>
+</body>
 </html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <nav>
+        <h1>CalculatorApp</h1>
+        <h1 id = "time">03:03:03 PM</h1>
+    </nav>
+    <main>
+        <section>
+            <input type="text">
+            <article>
+                <button onclick="getNumbers(7)">7</button>
+                <button onclick="getNumbers(8)">8</button>
+                <button onclick="getNumbers(9)">9</button>
+                <button onclick="getOperator('/')">%</button>
+                <button onclick="getNumbers(4)">4</button>
+                <button onclick="getNumbers(5)">5</button>
+                <button onclick="getNumbers(6)">6</button>
+                <button onclick="getOperator('*')">X</button>
+                <button onclick="getNumbers(1)">1</button>
+                <button onclick="getNumbers(2)">2</button>
+                <button onclick="getNumbers(3)">3</button>
+                <button onclick="getOperator('-')">-</button>
+                <button onclick="getNumbers(0)">0</button>
+                <button onclick="getOperator('.')">.</button>
+                <button onclick="clearInput()">clear</button>
+                <button onclick="getOperator('+')">+</button>
+                <button onclick="goBack()">back</button>
+                <button onclick="calculate()">=</button>
+            </article>
+        </section>
+    </main>
+    <script src="./app.js"></script>
+</body>
+
+</html>
